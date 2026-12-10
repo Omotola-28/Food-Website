@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - BurgerByte</title>
+    <link rel="stylesheet" href="checkout.css">
+</head>
+<body>
+
+    <nav>
+        <h2>🍔 BurgerByte Checkout</h2>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="receipt.html">Receipt</a></li>
+            <li><a href="admin.html">Admin</a></li>
+            <li><a href="#" id="dark-mode-toggle">
+        🌙 Dark Mode </a></li>
+        </ul>
+
+    </nav>
+
+    <div class="checkout-container">
+
+        <div class="order-summary">
+
+            <h2>Order Summary</h2>
+
+            <div id="order-items"></div>
+
+            <h3>
+                Total:
+                <span id="total-price">₦0</span>
+            </h3>
+
+        </div>
+
+        <div class="customer-form">
+
+            <h2>Customer Details</h2>
+            
+            <form id="checkout-form">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Full Name"
+                    required
+                >
+
+                <input
+                    type="tel"
+                    id="phone"
+                    placeholder="Phone Number"
+                    required
+                >
+
+                <textarea
+                    id="address"
+                    placeholder="Delivery Address"
+                    required
+                ></textarea>
+
+                <button type="submit">
+                    Place Order
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="checkout.js"></script>
+    <script src="darkmode.js"></script>
+
+</body>
+</html>

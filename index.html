@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BurgerByte</title>
+    <script>
+      (function () {
+        const loggedIn = localStorage.getItem("loggedIn") === "true";
+        const userExists = Boolean(localStorage.getItem("user"));
+        if (!loggedIn) {
+          window.location.replace(userExists ? "login.html" : "register.html");
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="logo">🍔 BurgerByte</div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li>
+    <a href="cart.html">
+        Cart (<span id="cart-count">0</span>)
+    </a>
+</li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="admin.html">Admin</a></li>
+            <li><a href="#" id="logout-btn">Logout</a> </li>
+            <li><a href="#" id="dark-mode-toggle">
+        🌙 Dark Mode </a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+
+        <div class="hero-text">
+
+            <h1>Fresh Burgers & Hot Pizzas Delivered To Your Door</h1>
+
+            <p>
+                Experience the taste of freshly prepared burgers and
+                delicious pizzas made with premium ingredients.
+            </p>
+
+            <a href="menu.html" class="btn">
+                Order Now
+            </a>
+
+        </div>
+
+        
+
+    </div>
+    <section class="reviews">
+
+ 
+
+</section>
+
+</section>
+    
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 BurgerByte. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+
+const logoutBtn =
+document.getElementById("logout-btn");
+
+if(logoutBtn){
+
+    logoutBtn.addEventListener("click", function(e){
+
+        e.preventDefault();
+
+        localStorage.removeItem("loggedIn");
+
+        window.location.href = "login.html";
+
+    });
+
+}
+</script>
+
+<script src="darkmode.js"></script>
+
+
+</body>
+</html>
