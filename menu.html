@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - BurgerByte</title>
+    <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+
+    <nav>
+        <h2>🍔 BurgerByte</h2>
+       
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li>
+    <a href="cart.html">
+        Cart (<span id="cart-count">0</span>)
+    </a>
+</li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="admin.html" style="display:none">Admin</a></li>
+            <li><a href="#" id="logout-btn">Logout</a> </li>
+            
+        </ul>
+    </nav>
+
+    <section class="menu-section">
+
+    <h1>Our Menu</h1>
+
+    <div class="menu-controls">
+
+        <input
+            type="text"
+            id="search-input"
+            placeholder="Search food..."
+        >
+
+        <select id="category-filter">
+
+            <option value="all">All Categories</option>
+            <option value="Burger">Burgers</option>
+            <option value="Pizza">Pizzas</option>
+
+        </select>
+
+    </div>
+
+    <div id="menu-container"></div>
+
+</section>
+
+    <script src="menu.js"></script>
+
+<script>
+(function () {
+    const ADMIN_EMAIL = "omotolaadebola30@gmail.com";
+    let user = null;
+    try { user = JSON.parse(localStorage.getItem("user") || "null"); } catch (e) {}
+    const isAdmin = localStorage.getItem("loggedIn") === "true" &&
+        user && typeof user.email === "string" &&
+        user.email.trim().toLowerCase() === ADMIN_EMAIL;
+
+    document.querySelectorAll('a[href="admin.html"]').forEach(function (link) {
+        link.style.display = isAdmin ? "" : "none";
+    });
+})();
+</script>
+
+</body>
+</html>

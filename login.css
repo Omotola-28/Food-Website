@@ -1,0 +1,116 @@
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    background-image:url(burger-pizza.png);
+    background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+    font-family:Arial,sans-serif;
+    
+    
+}
+
+
+.login-container{
+    width:400px;
+    background:rgba(255,255,255,0.95);
+    padding:30px;
+    border-radius:20px;
+     box-shadow:0 0 15px rgba(0,0,0,0.3);
+}
+
+.login-container h1{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.login-container input{
+    width:100%;
+    padding:9px;
+    border:none;
+    margin-bottom:15px;
+}
+
+.login-container button{
+    width:105%;
+    padding:12px;
+    background:#ff6600;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+p,a{
+    text-decoration: none;
+}
+#welcome-popup{
+    display:none;
+    position:fixed;
+    top:20px;
+    right:20px;
+    background:#ff6600;
+    color:white;
+    padding:15px 25px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Modern responsive authentication pages */
+* { box-sizing: border-box; }
+html, body { width: 100%; min-height: 100%; margin: 0; }
+body {
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: 24px 16px;
+  overflow-x: hidden;
+  background-color: #24170f;
+  background-image: linear-gradient(135deg, rgba(18,12,8,.72), rgba(18,12,8,.45)), url("images/burger-pizza.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.login-container {
+  width: min(100%, 430px);
+  margin: auto;
+  padding: clamp(24px, 5vw, 38px);
+  border: 1px solid rgba(255,255,255,.45);
+  border-radius: 22px;
+  background: rgba(255,255,255,.96);
+  box-shadow: 0 22px 70px rgba(0,0,0,.28);
+}
+.login-container h1 { color: #25211e; font-size: clamp(1.55rem, 5vw, 2rem); line-height: 1.2; }
+.login-container input {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  padding: 13px 14px;
+  margin: 0 0 15px;
+  border: 1px solid #dedbd8;
+  border-radius: 9px;
+  outline: none;
+  background: #fff;
+  font-size: 16px;
+}
+.login-container input:focus { border-color: #ff6600; box-shadow: 0 0 0 3px rgba(255,102,0,.13); }
+.login-container button {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 9px;
+  background: #ff6600;
+  color: #fff;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background .2s ease, transform .2s ease;
+}
+.login-container button:hover { background: #e85b00; transform: translateY(-1px); }
+.auth-switch { margin: 20px 0 0; text-align: center; color: #555; line-height: 1.5; }
+.auth-switch a, .login-container p a { color: #e85b00; font-weight: 700; }
+#welcome-popup { max-width: calc(100% - 32px); z-index: 10; }
+@media (max-width: 480px) {
+  body { padding: 18px 14px; }
+  .login-container { padding: 25px 19px; border-radius: 17px; }
+}
